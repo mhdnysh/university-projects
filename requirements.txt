@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+altair
+seaborn
+plotly
+geopandas
+folium
+streamlit-folium

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Important Dates Timeline</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- D3.js -->
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🌍 World Important Dates Timeline</h1>
+
+        <p class="subtitle">
+            Explore important historical events through an interactive timeline.
+        </p>
+
+        <!-- ===================== -->
+        <!-- Search & Filters -->
+        <!-- ===================== -->
+
+        <div class="controls">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search incident name...">
+
+            <select id="countryFilter">
+                <option value="All">All Countries</option>
+            </select>
+
+            <select id="typeFilter">
+                <option value="All">All Event Types</option>
+            </select>
+
+            <button id="resetBtn">
+                Reset Filters
+            </button>
+
+        </div>
+
+        <!-- ===================== -->
+        <!-- Dashboard -->
+        <!-- ===================== -->
+
+        <div class="dashboard">
+
+            <div class="card">
+                <h3>Total Events</h3>
+                <p id="totalEvents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Earliest Year</h3>
+                <p id="earliestYear">-</p>
+            </div>
+
+            <div class="card">
+                <h3>Latest Year</h3>
+                <p id="latestYear">-</p>
+            </div>
+
+            <div class="card">
+                <h3>Countries</h3>
+                <p id="countryCount">0</p>
+            </div>
+
+        </div>
+
+        <!-- ===================== -->
+        <!-- Legend -->
+        <!-- ===================== -->
+
+        <div id="legend"></div>
+
+        <!-- ===================== -->
+        <!-- Timeline -->
+        <!-- ===================== -->
+
+        <div id="timeline"></div>
+
+        <!-- ===================== -->
+        <!-- Tooltip -->
+        <!-- ===================== -->
+
+        <div id="tooltip" class="tooltip"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

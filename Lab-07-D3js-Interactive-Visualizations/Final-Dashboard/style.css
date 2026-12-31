@@ -1,0 +1,398 @@
+/* ===========================
+   GENERAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6fa;
+    color:#222;
+    padding-bottom:40px;
+}
+
+
+/* ===========================
+HEADER
+=========================== */
+
+header{
+
+    background:#0d6efd;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.15);
+
+}
+
+header h1{
+
+    font-size:34px;
+
+    margin-bottom:8px;
+
+}
+
+header p{
+
+    font-size:17px;
+
+}
+
+
+/* ===========================
+FILTERS
+=========================== */
+
+.filter-container{
+
+    width:95%;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:25px;
+
+}
+
+.filter{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.filter label{
+
+    margin-bottom:6px;
+
+    font-weight:bold;
+
+}
+
+.filter select{
+
+    width:170px;
+
+    padding:10px;
+
+    border-radius:8px;
+
+    border:1px solid #ccc;
+
+    font-size:15px;
+
+}
+
+#resetBtn{
+
+    padding:11px 22px;
+
+    border:none;
+
+    background:#dc3545;
+
+    color:white;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    margin-top:23px;
+
+    transition:.3s;
+
+}
+
+#resetBtn:hover{
+
+    background:#b02a37;
+
+}
+
+
+/* ===========================
+KPI CARDS
+=========================== */
+
+.kpi-container{
+
+    width:95%;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.card h3{
+
+    color:#666;
+
+    margin-bottom:15px;
+
+}
+
+.card h2{
+
+    color:#0d6efd;
+
+    font-size:30px;
+
+}
+
+
+/* ===========================
+CHARTS
+=========================== */
+
+.chart{
+
+    width:95%;
+
+    margin:auto;
+
+    margin-bottom:30px;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.chart h2{
+
+    margin-bottom:20px;
+
+    text-align:center;
+
+}
+
+
+/* ===========================
+TWO COLUMN
+=========================== */
+
+.two-column{
+
+    width:95%;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:25px;
+
+}
+
+
+/* ===========================
+SVG
+=========================== */
+
+svg{
+
+    width:100%;
+
+    height:420px;
+
+}
+
+
+/* ===========================
+TOOLTIP
+=========================== */
+
+#tooltip{
+
+    position:absolute;
+
+    background:#222;
+
+    color:white;
+
+    padding:10px;
+
+    border-radius:8px;
+
+    pointer-events:none;
+
+    opacity:0;
+
+    font-size:14px;
+
+    transition:.2s;
+
+    box-shadow:0 5px 12px rgba(0,0,0,.3);
+
+}
+
+
+/* ===========================
+AXES
+=========================== */
+
+.axis path,
+.axis line{
+
+    stroke:#999;
+
+}
+
+.axis text{
+
+    font-size:12px;
+
+}
+
+
+/* ===========================
+BAR
+=========================== */
+
+.bar{
+
+    fill:#4e79ff;
+
+}
+
+.bar:hover{
+
+    fill:#ff9800;
+
+}
+
+
+/* ===========================
+LINE
+=========================== */
+
+.line{
+
+    fill:none;
+
+    stroke:#0d6efd;
+
+    stroke-width:3;
+
+}
+
+
+/* ===========================
+SCATTER
+=========================== */
+
+.dot{
+
+    opacity:.75;
+
+}
+
+.dot:hover{
+
+    stroke:black;
+
+    stroke-width:2;
+
+}
+
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:1000px){
+
+.kpi-container{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.two-column{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+
+@media(max-width:650px){
+
+.kpi-container{
+
+grid-template-columns:1fr;
+
+}
+
+header h1{
+
+font-size:25px;
+
+}
+
+.filter-container{
+
+flex-direction:column;
+
+}
+
+}

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Academic Performance Analytics Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- D3.js -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar">
+
+        <h2>🎓 EduDash</h2>
+
+        <ul>
+
+            <li class="active">Dashboard</li>
+
+            <li>Executive Overview</li>
+
+            <li>Exploratory Analysis</li>
+
+            <li>Detailed Investigation</li>
+
+            <li>About</li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- ================= Main Content ================= -->
+
+    <main>
+
+        <!-- Header -->
+
+        <header>
+
+            <h1>Student Academic Performance Analytics Dashboard</h1>
+
+            <p>
+                Interactive Business Intelligence Dashboard using D3.js
+            </p>
+
+            <div class="last-update">
+
+                Last Updated:
+                <span id="lastUpdate"></span>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= KPI Section ================= -->
+
+        <section class="kpi-container">
+
+            <div class="kpi-card">
+
+                <h3>Total Students</h3>
+
+                <h2 id="totalStudents">0</h2>
+
+            </div>
+
+            <div class="kpi-card">
+
+                <h3>Average Final %</h3>
+
+                <h2 id="avgFinal">0%</h2>
+
+            </div>
+
+            <div class="kpi-card">
+
+                <h3>Pass Rate</h3>
+
+                <h2 id="passRate">0%</h2>
+
+            </div>
+
+            <div class="kpi-card">
+
+                <h3>Average Attendance</h3>
+
+                <h2 id="attendance">0%</h2>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= Executive Dashboard ================= -->
+
+        <section class="dashboard-grid">
+
+            <div class="chart-card">
+
+                <h3>Average Score by Academic Year</h3>
+
+                <div id="lineChart"></div>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h3>Average Score by Class</h3>
+
+                <div id="barChart"></div>
+
+            </div>
+
+            <div class="chart-card warning">
+
+                <h3>Academic Risk Summary</h3>
+
+                <div id="warningCard"></div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= Filters ================= -->
+
+        <section class="filter-section">
+
+            <select id="genderFilter">
+
+                <option value="All">Gender</option>
+
+            </select>
+
+            <select id="classFilter">
+
+                <option value="All">Class</option>
+
+            </select>
+
+            <select id="performanceFilter">
+
+                <option value="All">Performance</option>
+
+            </select>
+
+            <select id="internetFilter">
+
+                <option value="All">Internet Access</option>
+
+            </select>
+
+            <button id="resetFilters">
+
+                Reset Filters
+
+            </button>
+
+        </section>
+
+
+
+        <!-- ================= Exploratory Dashboard ================= -->
+
+        <section class="explore-grid">
+
+            <div class="chart-card">
+
+                <h3>Study Hours vs Final Percentage</h3>
+
+                <div id="scatterPlot"></div>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h3>Final Percentage Distribution</h3>
+
+                <div id="histogram"></div>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h3>Attendance × Performance Heatmap</h3>
+
+                <div id="heatmap"></div>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h3>Student Composition</h3>
+
+                <div id="treemap"></div>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h3>Performance by Gender</h3>
+
+                <div id="boxPlot"></div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= Detailed Investigation ================= -->
+
+        <section class="investigation">
+
+            <h2>
+
+                Student Investigation
+
+            </h2>
+
+            <div id="studentSummary"></div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+
+                        <th>Gender</th>
+
+                        <th>Class</th>
+
+                        <th>Attendance</th>
+
+                        <th>Final %</th>
+
+                        <th>Performance</th>
+
+                        <th>Pass/Fail</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="studentTable">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+
+    </main>
+
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

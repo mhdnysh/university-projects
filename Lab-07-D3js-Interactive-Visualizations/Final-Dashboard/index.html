@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Walmart Sales Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>Walmart Sales Dashboard</h1>
+
+        <p>
+            Interactive Data Visualization using D3.js
+        </p>
+
+    </header>
+
+
+    <!-- FILTERS -->
+
+    <section class="filter-container">
+
+        <div class="filter">
+
+            <label>Store</label>
+
+            <select id="storeFilter">
+
+                <option value="All">All Stores</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="filter">
+
+            <label>Holiday</label>
+
+            <select id="holidayFilter">
+
+                <option value="All">All</option>
+
+                <option value="1">Holiday</option>
+
+                <option value="0">Non-Holiday</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="filter">
+
+            <label>Year</label>
+
+            <select id="yearFilter">
+
+                <option value="All">All Years</option>
+
+            </select>
+
+        </div>
+
+
+        <button id="resetBtn">
+
+            Reset Filters
+
+        </button>
+
+    </section>
+
+
+    <!-- KPI CARDS -->
+
+    <section class="kpi-container">
+
+        <div class="card">
+
+            <h3>Total Sales</h3>
+
+            <h2 id="totalSales">$0</h2>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Average Weekly Sales</h3>
+
+            <h2 id="avgSales">$0</h2>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Total Stores</h3>
+
+            <h2 id="totalStores">0</h2>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Holiday Sales</h3>
+
+            <h2 id="holidaySales">$0</h2>
+
+        </div>
+
+    </section>
+
+
+    <!-- LINE CHART -->
+
+    <section class="chart">
+
+        <h2>Weekly Sales Trend</h2>
+
+        <svg id="lineChart"></svg>
+
+    </section>
+
+
+    <!-- BAR CHART -->
+
+    <section class="chart">
+
+        <h2>Total Sales by Store</h2>
+
+        <svg id="barChart"></svg>
+
+    </section>
+
+
+    <!-- DONUT + SCATTER -->
+
+    <section class="two-column">
+
+        <div class="chart">
+
+            <h2>Holiday vs Non-Holiday Sales</h2>
+
+            <svg id="donutChart"></svg>
+
+        </div>
+
+
+        <div class="chart">
+
+            <h2>Fuel Price vs Weekly Sales</h2>
+
+            <svg id="scatterChart"></svg>
+
+        </div>
+
+    </section>
+
+
+    <!-- TOOLTIP -->
+
+    <div id="tooltip"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
